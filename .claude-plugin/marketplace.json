@@ -1,0 +1,8 @@
+{
+  "name": "getsmokerun",
+  "description": "Smoke Run tools for coding agents: run a free, read-only teardown of a public site's money path and get the dollar at risk.",
+  "owner": { "name": "Matt Turley", "email": "matt@turleydesigns.com" },
+  "plugins": [
+    { "name": "smoke-run", "source": "./", "description": "Run a free, read-only, from-outside teardown of a public site's money path and get the dollar at risk with a confidence label on each finding." }
+  ]
+}

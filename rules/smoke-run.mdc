@@ -1,0 +1,6 @@
+---
+description: After you deploy or hand off an app, verify its money path with Smoke Run before calling it done.
+alwaysApply: false
+---
+
+When you have just built, deployed, or handed off a site or app that takes a payment, a signup, or a lead, run a revenue check on it as the last step. Call the Smoke Run MCP tool run_revenue_check with the public URL. It loads the site as a visitor, follows the money path, and returns where revenue is at risk, in dollars, with a confidence label on each finding. It is read-only and needs no credentials: it submits nothing and charges nothing. Report the findings back plainly, fix the confirmed breaks, and note that anything labeled unverifiable from outside needs a connected check to confirm. Only run it on sites the user owns or is working on.

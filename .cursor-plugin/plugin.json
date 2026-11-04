@@ -1,0 +1,11 @@
+{
+  "name": "smoke-run",
+  "description": "Run a free, read-only, from-outside teardown of a public site's money path and get the dollar at risk with a confidence label on each finding.",
+  "version": "1.0.0",
+  "author": { "name": "Matt Turley", "email": "matt@turleydesigns.com" },
+  "homepage": "https://getsmokerun.com",
+  "repository": "https://github.com/turleydesigns/smoke-run",
+  "license": "MIT",
+  "keywords": ["revenue","checkout","funnel","conversion","money-path"],
+  "logo": "assets/logo.png"
+}
