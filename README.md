@@ -1,6 +1,6 @@
 # Smoke Run
 
-Smoke Run runs a synthetic customer down a website's money path and reports, in dollars, where a step quietly breaks. It walks the real flow a visitor hits, from the landing page and the call to action through the lead form, checkout reachability, the confirmation, and the tracking, then tells you where you are losing money. It is read-only and needs no credentials: it submits no forms, completes no charges, and stores nothing.
+Smoke Run runs a synthetic customer down a website's money path and reports, in dollars, where a step quietly breaks. It walks the real flow a visitor hits, from the landing page and the call to action through the lead form, checkout reachability, the confirmation, and the tracking, then tells you where you are losing money. It is read-only and needs no credentials: it submits no forms, completes no charges, and does not save the report to an account.
 
 This repo is the agent packaging for Smoke Run: a remote MCP server plus a skill, a rule, and plugin manifests so coding agents can call it the moment they finish building an app.
 
@@ -55,7 +55,7 @@ Ask your agent, after it ships something:
 
 ## Limits and privacy
 
-The free tools read the public page only. They use no credentials, submit nothing, and store nothing. A clean result is not a backend audit: reading from outside cannot confirm that an order reached the CRM or the inbox, and Smoke Run labels anything it could not see rather than guessing. Only scan sites you own or are working on. See https://getsmokerun.com for privacy and terms.
+The free tools read the public page only. They use no credentials and submit nothing. Without a key the report is not saved to an account; Smoke Run keeps a usage log line (tool, site host, time, success, a one-way hash of the caller) and the second-look review of the findings. A clean result is not a backend audit: reading from outside cannot confirm that an order reached the CRM or the inbox, and Smoke Run labels anything it could not see rather than guessing. Only scan sites you own or are working on. See https://getsmokerun.com for privacy and terms.
 
 ## License
 
