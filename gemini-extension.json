@@ -1,0 +1,10 @@
+{
+  "name": "smoke-run",
+  "version": "1.0.0",
+  "description": "Smoke Run: a free, read-only outside check of a website's signup, lead form and checkout path. Remote MCP server, free tools need no key.",
+  "mcpServers": {
+    "smoke-run": {
+      "httpUrl": "https://getsmokerun.com/api/mcp"
+    }
+  }
+}
