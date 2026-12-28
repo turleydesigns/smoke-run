@@ -55,7 +55,7 @@ Ask your agent, after it ships something:
 
 ## Limits and privacy
 
-The free tools read the public page only. They use no credentials and submit nothing. Without a key the report is not saved to an account; Smoke Run keeps a usage log line (tool, site host, time, success, a one-way hash of the caller) and the second-look review of the findings. A clean result is not a backend audit: reading from outside cannot confirm that an order reached the CRM or the inbox, and Smoke Run labels anything it could not see rather than guessing. Only scan sites you own or are working on. See https://getsmokerun.com for privacy and terms.
+The free tools read the public page only. They use no credentials and submit nothing. Without a key the report is not saved to an account; Smoke Run keeps a usage log line (tool, site host, time, success, a one-way hash of the caller) and the second-look review of the findings. A clean result is not a backend audit: reading from outside cannot confirm that an order reached the CRM or the inbox, and Smoke Run labels anything it could not see rather than guessing. Only scan sites you own or are working on. See [getsmokerun.com](https://getsmokerun.com/?utm_source=github-readme&utm_medium=directory&utm_campaign=smokerun-30day) for privacy and terms.
 
 ## License
 
