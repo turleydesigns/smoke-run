@@ -2,6 +2,8 @@
 
 Smoke Run runs a synthetic customer down a website's money path and reports, in dollars, where a step quietly breaks. It walks the real flow a visitor hits, from the landing page and the call to action through the lead form, checkout reachability, the confirmation, and the tracking, then tells you where you are losing money. It is read-only and needs no credentials: it submits no forms, completes no charges, and does not save the report to an account.
 
+**Try it first, no install:** run the [free teardown of your site at getsmokerun.com](https://getsmokerun.com/teardown?utm_source=github-readme&utm_medium=directory&utm_campaign=readme-top). No account needed.
+
 This repo is the agent packaging for Smoke Run: a remote MCP server plus a skill, a rule, and plugin manifests so coding agents can call it the moment they finish building an app.
 
 ## What it does
